@@ -1,18 +1,18 @@
 ///*<!DOCTYPE HTML>
-<html>
-<head>
-<meta charset="utf-8">
-<title>Haziallatok</title>
-<link rel="stylesheet" href="css/style.css"/>
-</head>
-<body>
-   <audio id="tehen" src="Allathangok/tehen.wav"></audio>
-   <audio id="lo" src="Allathangok/lo.wav"></audio>
-   <audio id="malac" src="Allathangok/malac.wav"></audio>
-   <audio id="liba" src="Allathangok/liba.wav"></audio>
-   <audio id="csirke" src="Allathangok/csirke.wav"></audio>
-   <audio id="birka" src="Allathangok/birka.wav"></audio>
-   <div id="nav"><br>
+//<html>
+//<head>
+//<meta charset="utf-8">
+//<title>Haziallatok</title>
+//<link rel="stylesheet" href="css/style.css"/>
+//</head>
+//<body>
+  // <audio id="tehen" src="Allathangok/tehen.wav"></audio>
+ //  <audio id="lo" src="Allathangok/lo.wav"></audio>
+ //  <audio id="malac" src="Allathangok/malac.wav"></audio>
+ //  <audio id="liba" src="Allathangok/liba.wav"></audio>
+ //  <audio id="csirke" src="Allathangok/csirke.wav"></audio>
+  // <audio id="birka" src="Allathangok/birka.wav"></audio>
+ //  <div id="nav"><br>
       <div id="nav_wrapper">
 	  <ul>
 	  <li><a href="haziallatok.html">Kezdőlap</a></li>
