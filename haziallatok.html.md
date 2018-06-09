@@ -1,4 +1,4 @@
-<!DOCTYPE HTML>
+///*<!DOCTYPE HTML>
 <html>
 <head>
 <meta charset="utf-8">
@@ -53,4 +53,4 @@ A juh kérődző állat és szinte a füvön is megél – ezért lett a gyengé
 
          </script>
 </body>
-</html>
+</html>/*
